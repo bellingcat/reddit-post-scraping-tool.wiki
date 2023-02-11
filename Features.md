@@ -1,3 +1,0 @@
-- [x] Auto dark mode from 6pm - 6am
-- [x] Saves results to a JSON
-- [x] Other features will be added...
