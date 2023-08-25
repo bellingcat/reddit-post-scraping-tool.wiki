@@ -29,6 +29,7 @@ rpst --keyword [keyword] --subreddit [subreddit name (without 'r/')]
 | -t/--timeframe| TIMEFRAME  | [hour, day, week, month, year]           |  timeframe: hour, day, week, month, year (default: all) |
 | --json |      |   |  Specify to write found posts to a json file  |
 | --csv |      |   |  Specify to write found posts to a csv file  |
+| -d/--debug |      |   |  enable debug mode (show network logs)  |
 
 
 ## Setting up the GUI
