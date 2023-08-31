@@ -1,5 +1,5 @@
 ### Note
-> The program has both a CLI and a GUI
+> The program has both CLI and GUI variants
 ## Installing the CLI
 #### Note
 > The cli is cross-platform and in order to use it, you will need to have Python installed on your system
