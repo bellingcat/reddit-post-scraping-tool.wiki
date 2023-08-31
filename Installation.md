@@ -7,6 +7,11 @@
 ```
 pip install reddit-post-scraping-tool
 ```
+or 
+
+```
+pip install rpst
+```
 
 ### Install the dev version from [Dev branch](https://github.com/bellingcat/reddit-post-scraping-tool/tree/dev)
 #### Note
@@ -45,12 +50,11 @@ You can download the latest release of the GUI [here](https://github.com/belling
 
 
 ### 2. Extract the downloaded `.zip`
-![Screenshot_20230210_181651](https://user-images.githubusercontent.com/74001397/218141653-991a91cd-93d5-4640-b2f2-37d29e6a9c62.png)
+![2023-08-31_21-09](https://github.com/bellingcat/reddit-post-scraping-tool/assets/74001397/9f38d10e-b28d-43e2-a47b-90275940f756)
+
 
 ### 3. Run the binary
+Once extracted, you can then run the program by double clicking on a binary named `RPST.exe`
+![2023-08-31_21-09_1](https://github.com/bellingcat/reddit-post-scraping-tool/assets/74001397/6414e6d0-af21-4790-a431-5cf3378f30e5)
 
-Once extracted, you can then run the program by double clicking on a binary named `RPST (Reddit Post Scraping Tool).exe`
-![Screenshot_20230210_181933](https://user-images.githubusercontent.com/74001397/218142422-70f19a0a-db39-42ee-8ad4-22fe380e249b.png)
-
-![Screenshot_20230210_182210](https://user-images.githubusercontent.com/74001397/218142782-0a9ca4fb-7609-4855-a96b-c58885161166.png)
 
